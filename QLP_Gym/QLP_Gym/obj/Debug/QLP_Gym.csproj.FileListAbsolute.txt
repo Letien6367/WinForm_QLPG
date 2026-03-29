@@ -1,0 +1,104 @@
+D:\QLP_Gym\QLP_Gym\bin\Debug\QLP_Gym.exe.config
+D:\QLP_Gym\QLP_Gym\bin\Debug\QLP_Gym.exe
+D:\QLP_Gym\QLP_Gym\bin\Debug\QLP_Gym.pdb
+D:\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.csproj.AssemblyReference.cache
+D:\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.FrormHome.resources
+D:\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.Properties.Resources.resources
+D:\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.csproj.GenerateResource.cache
+D:\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.csproj.CoreCompileInputs.cache
+D:\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.exe
+D:\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.pdb
+D:\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.exe.config
+D:\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.Forms.FormHoiVien.resources
+D:\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.Forms.FormGoiTap.resources
+D:\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.Forms.FormHLV.resources
+D:\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.Forms.FromLichtap.resources
+D:\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.Forms.FormDangkyGT.resources
+D:\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.FormLogin.resources
+C:\Users\phamt\OneDrive\Máy tính\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\QLP_Gym.exe.config
+C:\Users\phamt\OneDrive\Máy tính\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\QLP_Gym.exe
+C:\Users\phamt\OneDrive\Máy tính\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\QLP_Gym.pdb
+C:\Users\phamt\OneDrive\Máy tính\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.csproj.AssemblyReference.cache
+C:\Users\phamt\OneDrive\Máy tính\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.exe.config
+C:\Users\phamt\OneDrive\Máy tính\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.FrormHome.resources
+C:\Users\phamt\OneDrive\Máy tính\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.FormLogin.resources
+C:\Users\phamt\OneDrive\Máy tính\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.Forms.FormDangkyGT.resources
+C:\Users\phamt\OneDrive\Máy tính\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.Forms.FormGoiTap.resources
+C:\Users\phamt\OneDrive\Máy tính\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.Forms.FormHLV.resources
+C:\Users\phamt\OneDrive\Máy tính\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.Forms.FormHoiVien.resources
+C:\Users\phamt\OneDrive\Máy tính\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.Forms.FromLichtap.resources
+C:\Users\phamt\OneDrive\Máy tính\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.Properties.Resources.resources
+C:\Users\phamt\OneDrive\Máy tính\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.csproj.GenerateResource.cache
+C:\Users\phamt\OneDrive\Máy tính\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.csproj.CoreCompileInputs.cache
+C:\Users\phamt\OneDrive\Máy tính\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.exe
+C:\Users\phamt\OneDrive\Máy tính\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.pdb
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\QLP_Gym.exe.config
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\QLP_Gym.exe
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\QLP_Gym.pdb
+D:\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.csproj.AssemblyReference.cache
+D:\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.exe.config
+D:\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.FrormHome.resources
+D:\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.FormLogin.resources
+D:\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.Forms.FormDangkyGT.resources
+D:\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.Forms.FormGoiTap.resources
+D:\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.Forms.FormHLV.resources
+D:\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.Forms.FormHoiVien.resources
+D:\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.Forms.FromLichtap.resources
+D:\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.Properties.Resources.resources
+D:\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.csproj.GenerateResource.cache
+D:\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.csproj.CoreCompileInputs.cache
+D:\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.exe
+D:\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.pdb
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\EnvDTE.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\stdole.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QLP_Gym\QLP_Gym\QLP_Gym\obj\Debug\QLP_Gym.csproj.Up2Date
